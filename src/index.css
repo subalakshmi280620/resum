@@ -1,0 +1,45 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+.navbar {
+  background:blue;
+  padding: 10px;
+  color: white;
+}
+
+.navbar a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.footer {
+  background:blue;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+.container {
+  padding: 20px;
+  background-color: lightblue;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+}
+
+.preview {
+  border: 1px solid #ccc;
+  padding: 15px;
+}
